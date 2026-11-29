@@ -73,7 +73,7 @@ What this means for businesses: AI agents are becoming a real audience for your 
         "points": [
             ("28 x2", "Core layers run twice\nfor every token"),
             ("200/s", "Tokens per second at\noff-peak times, per Z.ai"),
-            ("Vision", "Now reads images, such\nas UI mockups and charts"),
+            ("Vision", "Now reads images, such\nas UI mockups, diagrams"),
             ("Coding", "Live in GLM Coding Plan,\nAPI coming soon"),
         ],
         "body": """Chinese AI lab Z.ai is betting that a model can think harder by reusing its own layers.
