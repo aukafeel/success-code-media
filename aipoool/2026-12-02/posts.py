@@ -66,7 +66,7 @@ The key facts:
 The limits: the scores are Sakana's own. The model is weak on facts it must recall from memory, scoring 6.8 on SimpleQA Verified against 18.1 for Nemotron 3 Super, so it is designed to look things up rather than answer from memory.
 
 What this means for businesses: for search, document Q&A and work over internal knowledge bases, a small model that can run on your own servers may be enough. Match the model to the job, and test it on your own documents.""",
-        "tags": "#AIModels #SakanaAI #OpenModels #LLM #EnterpriseAI",
+        "tags": "#AIModels #SakanaAI #SmallLanguageModels #LLM #EnterpriseAI",
     },
     {
         "id": "d1202pm", "when": "2026-12-02T18:30:00", "kind": "image",
