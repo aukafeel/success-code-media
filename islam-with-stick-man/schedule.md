@@ -29,3 +29,5 @@ date | time | episode | title | metricool uuid
 2026-11-25 | 16:00 | #22 | The Honest Man and the Wooden Log | youtube:IXdj4BwYUQs (metricool -2157597586913672896)
 2026-11-27 | 16:00 | #23 | Prophet Musa Helps at the Well | youtube:ZnpxSJjtRDA (metricool 6003420804530523745)
 2026-11-28 | 16:00 | #24 | The Miracles of Prophet Isa | youtube:HIp7t6t85AI (metricool -3513662209590671013)
+2026-12-02 | 16:00 | #25 | Prophet Ibrahim and His Special Guests | metricool 7951607954543561637
+2026-12-03 | 16:00 | #26 | The Cloud That Watered a Garden | metricool 3807921203959709757
