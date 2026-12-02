@@ -1,0 +1,41 @@
+# AIPOOOL daily 08:30 knowledge explainers – topic bank
+
+Pick the first topic below that is NOT marked [done]. Mark it [done <date>] after scheduling.
+Add new evergreen AI/robotics topics at the end when fewer than 10 remain. Mix AI and robotics; avoid two robotics topics in a row.
+
+- [done 2026-11-21] How Claude works vs Claude Code (12:30 series)
+- [done 2026-11-22] Who is winning the AI race (12:30 series)
+- [done 2026-11-23] What is an AI agent (12:30 series)
+- [done 2026-11-24] How does a robot work (12:30 series)
+- [done 2026-11-25] What are agent skills (12:30 series)
+- [done 2026-12-04] What is RAG (retrieval-augmented generation)
+- Types of AI models: language, image, video, speech, robot (VLA); open vs closed; small vs frontier
+- How AI connects to your apps: connectors and MCP (Model Context Protocol)
+- How humanoid robots learn: teleoperation demos, simulation, world models, real-world practice
+- How AI makes images and video: diffusion, from noise to picture
+- Why AI makes things up (hallucinations) and how to check answers
+- What is a token and a context window
+- How an LLM is trained: pre-training, fine-tuning, RLHF
+- What is fine-tuning vs prompting vs RAG (when to use which)
+- How self-driving cars see: cameras, lidar, radar, sensor fusion
+- How robot hands grip: grippers, dexterous hands, force and touch sensing
+- What are embeddings and vector databases
+- How AI agents use tools and computers (computer use)
+- Multi-agent systems: orchestrator and sub-agents
+- What is a vision-language-action (VLA) model
+- How speech AI works: speech-to-text and text-to-speech
+- What GPUs and AI chips do, and why they matter
+- Edge AI vs cloud AI: running models on devices
+- How recommendation systems work
+- What is reinforcement learning (robots and games)
+- AI safety basics: guardrails, evaluations, human approval
+- What is prompt engineering: 5 techniques that work
+- How warehouse robots work: AMRs, picking arms, sortation
+- What is a digital twin and simulation for robots
+- Open-weight vs closed models: pros and cons for business
+- How AI coding assistants work (and Claude Code vs Cursor style tools)
+- Ten business tasks you can automate with AI
+- What is AGI vs today's AI
+- How drones navigate: GPS, vision, obstacle avoidance
+- What is synthetic data
+- How AI reads documents: OCR and document AI
