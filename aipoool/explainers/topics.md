@@ -10,7 +10,7 @@ Add new evergreen AI/robotics topics at the end when fewer than 10 remain. Mix A
 - [done 2026-11-25] What are agent skills (12:30 series)
 - [done 2026-12-04] What is RAG (retrieval-augmented generation)
 - [done 2026-12-05] Types of AI models: language, image, video, speech, robot (VLA); open vs closed; small vs frontier
-- How AI connects to your apps: connectors and MCP (Model Context Protocol)
+- [done 2026-12-06] How AI connects to your apps: connectors and MCP (Model Context Protocol)
 - How humanoid robots learn: teleoperation demos, simulation, world models, real-world practice
 - How AI makes images and video: diffusion, from noise to picture
 - Why AI makes things up (hallucinations) and how to check answers
