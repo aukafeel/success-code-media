@@ -44,7 +44,7 @@ What this means for businesses: treat every AI agent like a new employee. Give i
             ("0", "Hardware failures across\nthe beta fleet"),
             ("20 min", "From opening the box\nto folding laundry"),
         ],
-        "body": """A home robot has spent the autumn folding laundry in real family homes, not a lab.
+        "body": """A home robot has spent recent months folding laundry in real family homes, not a lab.
 
 On 3 December, robotics startup Sunday published results from the first cohort of its Founding Family Beta, and said it is opening the beta to more households. Its wheeled robot, Memo, focused on one chore: laundry.
 
