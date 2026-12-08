@@ -14,7 +14,7 @@ Add new evergreen AI/robotics topics at the end when fewer than 10 remain. Mix A
 - [done 2026-12-07] How humanoid robots learn: teleoperation demos, simulation, world models, real-world practice
 - [done 2026-12-08] How AI makes images and video: diffusion, from noise to picture
 - [done 2026-12-09] Why AI makes things up (hallucinations) and how to check answers
-- What is a token and a context window
+- [done 2026-12-10] What is a token and a context window
 - How an LLM is trained: pre-training, fine-tuning, RLHF
 - What is fine-tuning vs prompting vs RAG (when to use which)
 - How self-driving cars see: cameras, lidar, radar, sensor fusion
