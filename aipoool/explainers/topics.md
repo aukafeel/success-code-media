@@ -16,7 +16,7 @@ Add new evergreen AI/robotics topics at the end when fewer than 10 remain. Mix A
 - [done 2026-12-09] Why AI makes things up (hallucinations) and how to check answers
 - [done 2026-12-10] What is a token and a context window
 - [done 2026-12-11] How an LLM is trained: pre-training, fine-tuning, RLHF
-- What is fine-tuning vs prompting vs RAG (when to use which)
+- [done 2026-12-12] What is fine-tuning vs prompting vs RAG (when to use which)
 - How self-driving cars see: cameras, lidar, radar, sensor fusion
 - How robot hands grip: grippers, dexterous hands, force and touch sensing
 - What are embeddings and vector databases
