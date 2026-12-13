@@ -19,7 +19,7 @@ Add new evergreen AI/robotics topics at the end when fewer than 10 remain. Mix A
 - [done 2026-12-12] What is fine-tuning vs prompting vs RAG (when to use which)
 - [done 2026-12-13] How self-driving cars see: cameras, lidar, radar, sensor fusion
 - [done 2026-12-14] How robot hands grip: grippers, dexterous hands, force and touch sensing
-- What are embeddings and vector databases
+- [done 2026-12-15] What are embeddings and vector databases
 - How AI agents use tools and computers (computer use)
 - Multi-agent systems: orchestrator and sub-agents
 - What is a vision-language-action (VLA) model
