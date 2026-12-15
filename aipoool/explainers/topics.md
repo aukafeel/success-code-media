@@ -21,7 +21,7 @@ Add new evergreen AI/robotics topics at the end when fewer than 10 remain. Mix A
 - [done 2026-12-14] How robot hands grip: grippers, dexterous hands, force and touch sensing
 - [done 2026-12-15] What are embeddings and vector databases
 - [done 2026-12-16] How AI agents use tools and computers (computer use)
-- Multi-agent systems: orchestrator and sub-agents
+- [done 2026-12-17] Multi-agent systems: orchestrator and sub-agents
 - What is a vision-language-action (VLA) model
 - How speech AI works: speech-to-text and text-to-speech
 - What GPUs and AI chips do, and why they matter
