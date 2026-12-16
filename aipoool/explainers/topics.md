@@ -22,7 +22,7 @@ Add new evergreen AI/robotics topics at the end when fewer than 10 remain. Mix A
 - [done 2026-12-15] What are embeddings and vector databases
 - [done 2026-12-16] How AI agents use tools and computers (computer use)
 - [done 2026-12-17] Multi-agent systems: orchestrator and sub-agents
-- What is a vision-language-action (VLA) model
+- [done 2026-12-18] What is a vision-language-action (VLA) model
 - How speech AI works: speech-to-text and text-to-speech
 - What GPUs and AI chips do, and why they matter
 - Edge AI vs cloud AI: running models on devices
