@@ -24,7 +24,7 @@ Add new evergreen AI/robotics topics at the end when fewer than 10 remain. Mix A
 - [done 2026-12-17] Multi-agent systems: orchestrator and sub-agents
 - [done 2026-12-18] What is a vision-language-action (VLA) model
 - [done 2026-12-19] How speech AI works: speech-to-text and text-to-speech
-- What GPUs and AI chips do, and why they matter
+- [done 2026-12-20] What GPUs and AI chips do, and why they matter
 - Edge AI vs cloud AI: running models on devices
 - How recommendation systems work
 - What is reinforcement learning (robots and games)
