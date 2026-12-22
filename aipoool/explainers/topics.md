@@ -28,7 +28,7 @@ Add new evergreen AI/robotics topics at the end when fewer than 10 remain. Mix A
 - [done 2026-12-21] Edge AI vs cloud AI: running models on devices
 - [done 2026-12-22] How recommendation systems work
 - [done 2026-12-23] What is reinforcement learning (robots and games)
-- AI safety basics: guardrails, evaluations, human approval
+- [done 2026-12-24] AI safety basics: guardrails, evaluations, human approval
 - What is prompt engineering: 5 techniques that work
 - How warehouse robots work: AMRs, picking arms, sortation
 - What is a digital twin and simulation for robots
