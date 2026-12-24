@@ -30,7 +30,7 @@ Add new evergreen AI/robotics topics at the end when fewer than 10 remain. Mix A
 - [done 2026-12-23] What is reinforcement learning (robots and games)
 - [done 2026-12-24] AI safety basics: guardrails, evaluations, human approval
 - [done 2026-12-25] What is prompt engineering: 5 techniques that work
-- How warehouse robots work: AMRs, picking arms, sortation
+- [done 2026-12-26] How warehouse robots work: AMRs, picking arms, sortation
 - What is a digital twin and simulation for robots
 - Open-weight vs closed models: pros and cons for business
 - How AI coding assistants work (and Claude Code vs Cursor style tools)
