@@ -544,6 +544,8 @@ def sc_cycle(pen, sc, u, dur, a, p):
         x = min(max(x, 60 + bw / 2), W - 60 - bw / 2)
         c = S["acc"][i % len(S["acc"])]
         box = (x - bw / 2, y - bh / 2, x + bw / 2, y + bh / 2)
+        if S["node"] == "glass":  # translucent cards: mask the ring so it doesn't strike through the labels
+            pen.rr(box, fill=rgba(S["bg"], 0.92 * a * k))
         pen.node(box, c, a * k, 1.0)
         _label_in(pen, box, lab, sub, c, a * k, 30, 20)
 
