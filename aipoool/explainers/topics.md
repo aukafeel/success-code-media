@@ -33,7 +33,7 @@ Add new evergreen AI/robotics topics at the end when fewer than 10 remain. Mix A
 - [done 2026-12-26] How warehouse robots work: AMRs, picking arms, sortation
 - [done 2026-12-27] What is a digital twin and simulation for robots
 - [done 2026-12-28] Open-weight vs closed models: pros and cons for business
-- How AI coding assistants work (and Claude Code vs Cursor style tools)
+- [done 2026-12-29] How AI coding assistants work (and Claude Code vs Cursor style tools)
 - Ten business tasks you can automate with AI
 - What is AGI vs today's AI
 - How drones navigate: GPS, vision, obstacle avoidance
