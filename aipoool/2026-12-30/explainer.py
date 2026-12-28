@@ -51,5 +51,5 @@ Then build it in layers: a clear, repeatable task, your own data and examples, a
 One caution: AI output is a draft, not professional advice. Messages to customers still need to follow your legal obligations, such as spam and privacy rules.
 
 Automate the routine, and keep people on the decisions.""",
- "tags": "#AIExplained #AIAutomation #Productivity #SmallBusiness #FutureOfWork",
+ "tags": "#AIExplained #BusinessAutomation #Productivity #SmallBusiness #FutureOfWork",
 }]
