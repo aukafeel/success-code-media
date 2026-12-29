@@ -35,7 +35,7 @@ Add new evergreen AI/robotics topics at the end when fewer than 10 remain. Mix A
 - [done 2026-12-28] Open-weight vs closed models: pros and cons for business
 - [done 2026-12-29] How AI coding assistants work (and Claude Code vs Cursor style tools)
 - [done 2026-12-30] Ten business tasks you can automate with AI
-- What is AGI vs today's AI
+- [done 2026-12-31] What is AGI vs today's AI
 - How drones navigate: GPS, vision, obstacle avoidance
 - What is synthetic data
 - How AI reads documents: OCR and document AI
@@ -44,3 +44,8 @@ Add new evergreen AI/robotics topics at the end when fewer than 10 remain. Mix A
 - How cobots work: robots that share space with people
 - What is a world model in AI and robotics
 - How AI voice agents handle customer calls
+- What is AI inference, and why it drives AI costs
+- How autonomous mobile robots map a building (SLAM)
+- What is a small language model and when to use one
+- How exoskeletons and wearable robots work
+- What is agentic workflow automation vs classic RPA
