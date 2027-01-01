@@ -45,7 +45,7 @@ The results Xiaomi reported:
 - Two robots ran autonomously for 20 hours straight at the box-folding station of the Xiaomi EV Super Factory and folded 3,294 boxes
 - With one set of weights and no fine-tuning, robots completed more than 200 tasks in new environments, from pushing a cart to turning on a tap
 - In a formal test of 48 tasks over 96 trials, the success rate was 54.2%
-- On six complex tasks it more than doubled the average success rate of Xiaomi-Robotics-1 and the π0.5 model
+- On six complex tasks it beat Xiaomi-Robotics-1 and the π0.5 model, with its biggest lead when trained on only a fifth of the data
 - Xiaomi plans to open-source the model and offer it as an API "in the near future", with no date yet
 
 What this means for businesses: a 20-hour run on a live production line matters more than a polished demo video, because uptime is what factory buyers pay for. But a 54.2% success rate on varied tasks shows general-purpose robots still work best on narrow, repetitive jobs like packing, with people handling the exceptions.""",
