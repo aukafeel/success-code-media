@@ -38,7 +38,7 @@ Add new evergreen AI/robotics topics at the end when fewer than 10 remain. Mix A
 - [done 2026-12-31] What is AGI vs today's AI
 - [done 2027-01-01] How drones navigate: GPS, vision, obstacle avoidance
 - [done 2027-01-02] What is synthetic data
-- How AI reads documents: OCR and document AI
+- [done 2027-01-03] How AI reads documents: OCR and document AI
 - How AI image recognition works: computer vision basics
 - What are AI benchmarks and how to read them
 - How cobots work: robots that share space with people
